@@ -123,11 +123,11 @@ An AI-powered assistant built to support student learning and educational workfl
 ### GitHub Stats
 
 <p align="left">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=default&hide_border=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=YUGESH-R&show_icons=true&theme=default&hide_border=true&count_private=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YUGESH-R&layout=compact&hide_border=true" />
 </p>
 
-*(Replace `YOUR_GITHUB_USERNAME` — these are live, real stats pulled from your GitHub activity, not static numbers.)*
+*(Replace `YUGESH-R` — these are live, real stats pulled from your GitHub activity, not static numbers.)*
 
 ---
 
@@ -156,7 +156,7 @@ Worked on interface design and user-experience fundamentals, contributing to the
 
 ### Certifications
 
-- AI Infrastructure and Operations Fundamentals by NVIDIA — [Certificate]([YOUR_CERTIFICATE_URL](https://www.coursera.org/account/accomplishments/verify/NCHHQEJMGOIY?utm_source%3Dandroid%26utm_medium%3Dcertificate%26utm_content%3Dcert_image%26utm_campaign%3Dsharing_cta%26utm_product%3Dcourse))
+- AI Infrastructure and Operations Fundamentals by NVIDIA — [Certificate](YOUR_CERTIFICATE_URL:(https://www.coursera.org/account/accomplishments/verify/NCHHQEJMGOIY?utm_source%3Dandroid%26utm_medium%3Dcertificate%26utm_content%3Dcert_image%26utm_campaign%3Dsharing_cta%26utm_product%3Dcourse))
 - Introduction to Software Engineering by IBM — [Certificate]([YOUR_CERTIFICATE_URL](https://www.coursera.org/account/accomplishments/verify/OZXWV230ZAPY?utm_source%3Dandroid%26utm_medium%3Dcertificate%26utm_content%3Dcert_image%26utm_campaign%3Dsharing_cta%26utm_product%3Dcourse))
 - Python for Data Science, AI & Development by IBM — [Certificate]([YOUR_CERTIFICATE_URL](https://www.coursera.org/account/accomplishments/verify/X68GAYV0B0HX?utm_source%3Dandroid%26utm_medium%3Dcertificate%26utm_content%3Dcert_image%26utm_campaign%3Dsharing_cta%26utm_product%3Dcourse))
 - Introduction to Data Analytics by IBM — [Certificate]([YOUR_CERTIFICATE_URL](https://www.coursera.org/account/accomplishments/verify/SO2O26B2HJ8C?utm_source%3Dandroid%26utm_medium%3Dcertificate%26utm_content%3Dcert_image%26utm_campaign%3Dsharing_cta%26utm_product%3Dcourse))
